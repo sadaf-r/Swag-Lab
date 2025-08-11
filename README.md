@@ -33,8 +33,7 @@ SauceDemo_Automation/
 │   │-- resource.robot        # Excel reading utility
 │-- Main/
 │   │-- MainExecutor.robot  # Main test suite
-│-- data/
-│   │-- excel_data.xlsx         # Test input data
+│-- excel_data.xlsx         # Test input data
 │-- PageObjects/
 │   │-- Loactor files.robot    # POM 
 │-- Pages/
